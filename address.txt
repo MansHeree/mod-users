@@ -1,0 +1,2 @@
+# The address the mods connect to. Remove it and they stop connecting.
+https://mod-users.mansheree.workers.dev
